@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+
+
+body {
+  font-family: 'Source Code Pro', monospace;
+  background-color: black;
+  color: white;
+  margin: 0;
+  padding: 0 16px; /* left-right se thoda space */
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 0 20px; /* mobile view ke liye zyada space */
+  }
+}
